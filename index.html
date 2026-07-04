@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Filxz - Exclusive Beats</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #050505;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* tło premium */
+.bg {
+    position: fixed;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle at 20% 20%, rgba(255,255,255,0.07), transparent 40%),
+                radial-gradient(circle at 80% 60%, rgba(255,255,255,0.04), transparent 40%);
+    animation: move 12s infinite linear;
+    z-index: -1;
+}
+
+@keyframes move {
+    0% { transform: translate(0,0); }
+    50% { transform: translate(-5%, -5%); }
+    100% { transform: translate(0,0); }
+}
+
+/* wejście */
+.fade {
+    animation: fadeIn 1.2s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* badge */
+.badge {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 999px;
+    background: white;
+    color: black;
+    font-size: 12px;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+h1 {
+    font-size: 44px;
+    margin: 20px 0 10px;
+}
+
+.subtitle {
+    opacity: 0.7;
+    margin-bottom: 30px;
+}
+
+/* karta */
+.card {
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.04);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 40px rgba(255,255,255,0.05);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.02);
+}
+
+audio {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 24px;
+    background: white;
+    color: black;
+    text-decoration: none;
+    border-radius: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.button:hover {
+    transform: scale(1.06);
+}
+
+.socials {
+    margin-top: 35px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+.box {
+    padding: 18px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.05);
+}
+
+.small {
+    font-size: 12px;
+    opacity: 0.7;
+}
+
+a { color: white; text-decoration: none; }
+</style>
+
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<div class="container fade">
+
+<div class="badge">🎧 PRODUCER PAGE</div>
+
+<h1>Filxz</h1>
+<p class="subtitle">Exclusive beats / underground producer / trap • drill • ambient</p>
+
+<div class="card">
+
+<h2>🎵 Latest Exclusive Beat</h2>
+
+<audio controls>
+  <source src="beat.mp3" type="audio/mpeg">
+</audio>
+
+<br>
+
+<a class="button" href="beat.mp3" download>⬇ Download Beat</a>
+
+</div>
+
+<div class="socials">
+
+<div class="box">
+<h3>📱 TikTok</h3>
+<p>@prod.byfilxzz</p>
+</div>
+
+<div class="box">
+<h3>📸 Instagram</h3>
+<p>@prod.filxz</p>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
